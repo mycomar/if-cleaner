@@ -1,0 +1,22 @@
+{
+ "version": "1.0",
+ "date": "2026-12-22",
+ "needs_app": 1,
+ "notes": [
+  "First shared version"
+ ],
+ "files": {
+  "if_clean_app.py": {
+   "sha256": "62e26d27dd3b539c2dc7b293e64bd62a358dace2e4adc2d29ada06a324c6bff8",
+   "size": 236882
+  },
+  "if_clean_png.py": {
+   "sha256": "6fc28134948e9a7a7732fef34e3674d532fbb36d4711432dbbb917d01150b27b",
+   "size": 39311
+  },
+  "if_clean_pptx.py": {
+   "sha256": "ba6832e558df6d9d5c00ad2bef40971eea860ebf1b3c52e535c2855af21b32a9",
+   "size": 8133
+  }
+ }
+}
